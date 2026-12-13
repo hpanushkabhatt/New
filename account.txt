@@ -1,1 +1,80 @@
 
+[
+    {
+        "name": "datr",
+        "value": "FpkeayndnmJoDCysz4LSCDZJ",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "sb",
+        "value": "Fpkea7OlkQZMy-cl7lFNyx8V",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "m_pixel_ratio",
+        "value": "3",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "wd",
+        "value": "360x800",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "c_user",
+        "value": "61597512330854",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "xs",
+        "value": "50%3AjaldU8-dcGXL6w%3A2%3A1797167477%3A-1%3A-1",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "locale",
+        "value": "en_GB",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "pas",
+        "value": "61597512330854%3ARsq2mrrS2v",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "fr",
+        "value": "0RSZTeTAaPegDVSDe.AWcmYbY4mEfcqC8WHC6WWriXeJtqiewAqLW-EJewFRUQM3Q-3V4.BrHpkW..AAA.0.0.BrHqeE.AWc-uF5uK9sFcsDkshvnS5ZxM-0",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "wl_cbv",
+        "value": "v2%3Bclient_version%3A3393%3Btimestamp%3A1797171076",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    },
+    {
+        "name": "fbl_st",
+        "value": "100416894%3BT%3A29952851",
+        "domain": ".facebook.com",
+        "path": "\/",
+        "expires": 1828707082
+    }
+]
