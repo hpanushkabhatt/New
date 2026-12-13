@@ -16,7 +16,7 @@ const log = require("./logger/log.js");
 const ROOT = __dirname;
 const PORT = process.env.PORT || 3000;
 // ===== DASHBOARD PASSWORD (change it here) =====
-const PANEL_PASSWORD = "rahat123";
+const PANEL_PASSWORD = "admin";
 const HOT_FILE = ".dashboard-hot.js";
 const LOG_LIMIT = 1500;
 const MAX_FILE_SIZE = 2 * 1024 * 1024;
