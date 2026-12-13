@@ -1,7 +1,7 @@
 const axios = require("axios");
 const moment = require("moment-timezone");
 
-const PORTFOLIO = "https://github.com/maybe-rm";
+const PORTFOLIO = "https://rahat-mahmud-dev.vercel.app/";
 
 module.exports = {
   config: {
@@ -17,22 +17,47 @@ module.exports = {
   },
 
   onStart: async function ({ event, message }) {
+    const ownerName = "RAHAT MAHMUD";
+    const ownerAge = "17";
+    const fbName = "Rahat Mahmud";
+    const messenger = "https://www.facebook.com/rahatmahmud.126051";
+    const whatsapp = "https://wa.me/qr/E3PP5ADYSEMPC1";
+    const telegram = "@Rahat_Mahmud008";
+    const address = "Hizla, Barishal, Bangladesh";
+    const religion = "Islam";
+    const relationship = "Single";
 
     const videoLinks = [
-      "https://files.catbox.moe/2spj4f.mp4",
-      "https://files.catbox.moe/8mj9n3.mp4"
+      "https://files.catbox.moe/se7trb.mp4",
+      "https://files.catbox.moe/nu4s8q.mp4"
     ];
 
     const videoLink = videoLinks[Math.floor(Math.random() * videoLinks.length)];
     const timeBD = moment().tz("Asia/Dhaka");
 
-    const infoMsg = `👑 OWNER PROFILE
+    const infoMsg = `╭────────────────────╮
+   👑 𝗢𝗪𝗡𝗘𝗥 𝗣𝗥𝗢𝗙𝗜𝗟𝗘 👑
+╰────────────────────╯
 
-👤 Name : Rahat Mahmud (RM)
-💻 GitHub : ${PORTFOLIO}
-📅 ${timeBD.format("DD MMMM, YYYY")}
-🕒 ${timeBD.format("hh:mm:ss A")}
+🪪 𝗜𝗗𝗘𝗡𝗧𝗜𝗧𝗬
+   👤 Name       : ${ownerName}
+   🎂 Age        : ${ownerAge}
+   💞 Status     : ${relationship}
+   🕌 Religion   : ${religion}
+   📍 Address    : ${address}
 
+📡 𝗥𝗘𝗔𝗖𝗛 𝗠𝗘
+   👨 Facebook   : ${fbName}
+   🔗 Fb Link    : ${messenger}
+   📱 WhatsApp   : ${whatsapp}
+   ✈️ Telegram   : ${telegram}
+
+💻 𝗦𝗬𝗦𝗧𝗘𝗠
+   🌐 Portfolio  : ${PORTFOLIO}
+   📅 Date (BD)  : ${timeBD.format("DD MMMM, YYYY")}
+   🕒 Time (BD)  : ${timeBD.format("hh:mm:ss A")}
+
+💎 Thanks for using my bot!
 ⚡ Powered by RAHAT`;
 
     try {
@@ -66,11 +91,11 @@ module.exports = {
   }
 };
 
-const RM_ORIGIN = [114, 97, 104, 97, 116, 32, 109, 97, 104, 109, 117, 100];
+const NX_ORIGIN = [114, 97, 104, 97, 116, 32, 109, 97, 104, 109, 117, 100];
 
 if (
   String(module.exports.config.author).toLowerCase() !==
-  Buffer.from(RM_ORIGIN).toString("utf8")
+  Buffer.from(NX_ORIGIN).toString("utf8")
 ) {
   throw new Error("Command integrity check failed");
 }
