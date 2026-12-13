@@ -1,7 +1,7 @@
 const axios = require("axios");
 
-const REPO_OWNER = "xalmandevv";
-const REPO_NAME = "GOAT-BOT-UPDATED";
+const REPO_OWNER = "maybe-rm";
+const REPO_NAME = "RM-GOATBOT";
 const REPO_LINK = `https://github.com/${REPO_OWNER}/${REPO_NAME}`;
 const REPO_API = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}`;
 
@@ -21,7 +21,7 @@ module.exports = {
 
   langs: {
     en: {
-      current: `🐐 𝗚𝗢𝗔𝗧-𝗕𝗢𝗧-𝗨𝗣𝗗𝗔𝗧𝗘𝗗\n━━━━━━━━━━━━━━━━━━━━\n⭐ ▰▰▰▰▰▰▰▱▱▱  %2 Stars\n🍴 ▰▰▰▰▰▰▰▰▰▱  %3 Forks\n━━━━━━━━━━━━━━━━━━━━\n🔗 %1\n👑 Maintained by NΞGΛTIVΞ XΛLMΛN`
+      current: `🐐 𝗚𝗢𝗔𝗧-𝗕𝗢𝗧-𝗨𝗣𝗗𝗔𝗧𝗘𝗗\n━━━━━━━━━━━━━━━━━━━━\n⭐ ▰▰▰▰▰▰▰▱▱▱  %2 Stars\n🍴 ▰▰▰▰▰▰▰▰▰▱  %3 Forks\n━━━━━━━━━━━━━━━━━━━━\n🔗 %1\n👑 Maintained by RAHAT MAHMUD`
     }
   },
 
