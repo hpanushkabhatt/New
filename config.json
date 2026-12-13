@@ -60,7 +60,7 @@
   },
   "nickNameBot": "୨ৎ 𝑴𝒊𝒌𝒖 𝑪𝒉𝒂𝒏 🎀くめ",
   "prefix": "/",
-  "adminPrefix": "/",
+  "adminPrefix": ")",
   "usePrefix": {
     "enable": true,
     "notes": "if enable is set to false, NO ONE needs a prefix to use commands (global no-prefix mode). Leave this true and use adminUsePrefix below instead for admin-only no-prefix.",
@@ -96,7 +96,7 @@
     "enable": true,
     "expireVerifyCode": 300000,
     "port": 3000,
-    "adminKey": "rahat123"
+    "adminKey": "admin"
   },
   "serverUptime": {
     "enable": false,
